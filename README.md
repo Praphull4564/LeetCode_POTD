@@ -658,6 +658,7 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0547-number-of-provinces) |
+| [2076-process-restricted-friend-requests](https://github.com/Praphull4564/LeetCode_POTD/tree/master/2076-process-restricted-friend-requests) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Praphull4564/LeetCode_POTD/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Heap (Priority Queue)
@@ -691,6 +692,7 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 | [0797-all-paths-from-source-to-target](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0841-keys-and-rooms) |
+| [2076-process-restricted-friend-requests](https://github.com/Praphull4564/LeetCode_POTD/tree/master/2076-process-restricted-friend-requests) |
 | [3310-remove-methods-from-project](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3310-remove-methods-from-project) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3620-network-recovery-pathways) |
