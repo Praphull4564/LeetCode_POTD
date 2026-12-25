@@ -208,6 +208,7 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0672-bulb-switcher-ii) |
 | [0797-all-paths-from-source-to-target](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0841-keys-and-rooms) |
@@ -227,6 +228,7 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 | [0301-remove-invalid-parentheses](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0672-bulb-switcher-ii) |
 | [0797-all-paths-from-source-to-target](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0841-keys-and-rooms) |
@@ -424,6 +426,7 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Praphull4564/LeetCode_POTD/tree/master/1386-cinema-seat-allocation) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Praphull4564/LeetCode_POTD/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3513-number-of-unique-xor-triplets-i) |
@@ -478,6 +481,7 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 | [0458-poor-pigs](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0458-poor-pigs) |
 | [0486-predict-the-winner](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0877-stone-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Praphull4564/LeetCode_POTD/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/1140-stone-game-ii) |
