@@ -172,6 +172,7 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3838-weighted-word-mapping](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -422,6 +423,7 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3731-find-missing-elements) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3842-toggle-light-bulbs](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3934-smallest-unique-subarray) |
 ## Bit Manipulation
 |  |
@@ -469,6 +471,7 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3731-find-missing-elements](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Math
@@ -596,6 +599,7 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 | [3612-process-string-with-special-operations-i](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3614-process-string-with-special-operations-ii) |
 | [3838-weighted-word-mapping](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3838-weighted-word-mapping) |
+| [3842-toggle-light-bulbs](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Praphull4564/LeetCode_POTD/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Tree
 |  |
