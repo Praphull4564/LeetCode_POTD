@@ -190,6 +190,7 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 | [0033-search-in-rotated-sorted-array](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0033-search-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0278-first-bad-version) |
 | [0354-russian-doll-envelopes](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0354-russian-doll-envelopes) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Praphull4564/LeetCode_POTD/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Praphull4564/LeetCode_POTD/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -835,4 +836,8 @@ Here, I upload my daily solutions to LeetCode problems along with optimized appr
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/Praphull4564/LeetCode_POTD/tree/master/1357-apply-discount-every-n-orders) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Praphull4564/LeetCode_POTD/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
